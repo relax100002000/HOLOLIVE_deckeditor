@@ -41040,5 +41040,2780 @@ var cardData = [
 		"", //ART5
 		"", //EXTRA
 		"" //BAN
+		],
+	[
+		"hBP10-001", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-001_OSR.png", //SRC
+		"獅白ぼたん", //NAME
+		"推しホロメン", //TYPE
+		"", //TYPE2
+		"", //TAG
+		"OSR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"5", //HP
+		"", //LEVEL
+		"", //BATON
+		"ゲージ溜め<br>自分の〈獅白ぼたん〉がこのターンに3回目のアーツを使った時、自分のデッキを1枚引く。自分の〈獅白ぼたん〉がこのターンに4回目のアーツを使う時、そのアーツ+30。", //STAGESKILL
+		"[ホロパワー:-3]<br>ダウンボーナス<br>[ターンに1回]自分の〈獅白ぼたん〉がこのターンに使った4回目のアーツで相手のホロメンをダウンさせた時に使える:自分のライフが2以上なら、自分のデッキを3枚引く。自分のライフが1なら、相手のライフ-1。", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-002", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-002_OSR.png", //SRC
+		"アユンダ・リス", //NAME
+		"推しホロメン", //TYPE
+		"", //TYPE2
+		"", //TAG
+		"OSR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"5", //HP
+		"", //LEVEL
+		"", //BATON
+		"クールなアユンダ<br>[ターンに1回]自分のセンターが〈アユンダ・リス〉なら、自分のエールステップの後に、もう1回エールステップを開始する。", //STAGESKILL
+		"[ホロパワー:-5]<br>天真爛漫なリス<br>[ターンに1回]自分のアーカイブの[緑青黄]エールすべてを自分のセンターホロメンに送る。自分のステージにエールが10枚以上あるなら、このターンの間、自分のステージの〈アユンダ・リス〉全員のアーツ+50。", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-003", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-003_OSR.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"推しホロメン", //TYPE
+		"", //TYPE2
+		"", //TAG
+		"OSR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"5", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"[ホロパワー:-2]<br>最強テイマー<br>[ターンに1回]自分のデッキから、異なるカード名の#恐竜を持つツール2枚を公開し、手札に加える。そしてデッキをシャッフルする。", //SKILL
+		"[ホロパワー:-3]<br>原始の洗礼<br>[ゲームに1回]自分のセンターが2nd〈アキ・ローゼンタール〉なら、お互いの#恐竜を持つツールが付いていない[センターホロメンとコラボホロメン]に特殊ダメージ100を与える。ただし、この能力でダウンしてもライフは減らない。", //SPSKILL
+		"", //KEYWORD
+		"", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-004", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-004_OSR.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"推しホロメン", //TYPE
+		"", //TYPE2
+		"", //TAG
+		"OSR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"5", //HP
+		"", //LEVEL
+		"", //BATON
+		"知識あふれる文化人<br>ゲーム開始前に、自分のデッキの上から10枚をホロパワーにする(ホロパワーは1枚ずつ置く)。", //STAGESKILL
+		"[ホロパワー:-3]<br>今日はこれだけ覚えて帰ってください<br>[ターンに1回]自分の#ReGLOSSを持つコラボホロメンがいるなら、この能力でホロパワーからアーカイブしたカードの中から1枚を手札に加える。", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-005", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-005_OSR.png", //SRC
+		"一条莉々華", //NAME
+		"推しホロメン", //TYPE
+		"", //TYPE2
+		"", //TAG
+		"OSR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"10", //HP
+		"", //LEVEL
+		"", //BATON
+		"社長の一手<br>自分のターンが終了する時、自分のライフの上から1枚をエールデッキの下に戻す。自分のライフが3以下で、自分のコラボが〈一条莉々華〉なら、戻さない。", //STAGESKILL
+		"[ホロパワー:-2]<br>莉々華のスペシャリテ<br>[ターンに1回]自分のデッキを3枚引く。その後、このターンに自分が〈限界飯〉を使っていないなら、自分の手札2枚をアーカイブする。", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-006", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-006_OSR.png", //SRC
+		"鈴鳴つづり", //NAME
+		"推しホロメン", //TYPE
+		"", //TYPE2
+		"", //TAG
+		"OSR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"5", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"[ホロパワー:-2]<br>運び屋のお仕事<br>[ターンに1回]相手のエールデッキの上から2枚を相手のホロメン1人に送る。この能力で送ったエール1枚につき、自分のデッキを1枚引く。", //SKILL
+		"[ホロパワー:-2]<br>お届けの報酬<br>[ゲームに1回]相手のステージのホロメン1人を選ぶ。選んだホロメンに、そのホロメンのエール1枚につき、特殊ダメージ30を与える。", //SPSKILL
+		"", //KEYWORD
+		"", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-007", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-007_C.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"白<br>もう一発!<br>10<br>[センターポジション限定][ターンに1回]このアーツを使った後、同じアーツをもう1回使える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-008", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-008_U.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>ｽﾃﾝﾊﾞｰｲ<br>自分が後攻で最初のターンなら、自分のデッキから、[1st〈獅白ぼたん〉と〈獅白ぼたんのアケコン〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"◇<br>さすしし<br>10<br>このホロメンのエール1枚を自分の他のホロメンに付け替えられる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-009", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-009_C.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"160", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>スキあり!<br>[センターポジション限定]相手のセンターホロメンに特殊ダメージ30を与える。", //KEYWORD
+		"白<br>ガードクラッシュ!<br>40+<br>このアーツがこのターンに使う3回目のアーツなら、このアーツ+30。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-010", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-010_U.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"180", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>ガードもなんとかする獅白ぼたん<br>[センターポジション限定]このホロメンがアーツダメージを受ける時、受けるダメージが30~50なら、そのダメージを受けない。", //KEYWORD
+		"白白<br>スタンコンボ!<br>20<br>このアーツでダメージを与えた時、前の相手のターンに自分のホロメンがダウンしていたなら、このアーツの対象のホロメンをお休みさせてバックポジションに移動させる。そのホロメンは次の相手のリセットステップでアクティブにならない。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-011", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-011_R.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>争え…<br>自分のデッキから、〈獅白ぼたんのアケコン〉1枚を自分の〈獅白ぼたん〉に付ける。そしてデッキをシャッフルする。", //KEYWORD
+		"白<br>連打!<br>10<br>[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-012", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-012_U.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>ねぽらぼの絆<br>自分のデッキから、#5期生を持つ2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"白<br>ラッシュ!<br>20紫+50<br>[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-013", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-013_RR.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"白<br>どんどん行こうか<br>20赤+50<br>このアーツを使った後、このホロメンが持つ異なるアーツ名のアーツをもう1回使える。", //ART1
+		"白◇<br>ずっと、ぼターン!<br>100+赤+50<br>このアーツがこのターンに使う3回目のアーツなら、このアーツ+50。4回目のアーツなら、かわりに、このアーツ+70し、自分のデッキの上から1枚をホロパワーにする。", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-014", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-014_U.png", //SRC
+		"大空スバル", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #2期生 #トリ", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>国際部からの応援<br>自分のステージに〈ハコス・ベールズ〉がいるなら、このホロメンのアーツに必要な無色-1。", //KEYWORD
+		"白◇◇<br>スバルの底力なめんじゃねえ!<br>70+赤+50<br>自分のステージに〈大空スバル〉が4人以上いるなら、このアーツ+70。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-015", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-015_C.png", //SRC
+		"兎田ぺこら", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #3期生 #ケモミミ", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>あんたたち、いくわよ!ぺこ!<br>自分のデッキから、〈野うさぎ同盟〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"◇<br>ぺこらいぶの時間<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-016", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-016_R.png", //SRC
+		"兎田ぺこら", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#JP #3期生 #ケモミミ", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"240", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>こーうん!<br>[センターポジション限定]このホロメン以外の自分の〈兎田ぺこら〉全員が受けるアーツダメージ-20。", //KEYWORD
+		"白◇<br>あわよくばもっていく<br>50<br>自分のデッキの上から4枚を見る。その中から、〈兎田ぺこら〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-017", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-017_RR.png", //SRC
+		"兎田ぺこら", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #3期生 #ケモミミ", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>汚くてもなんでも勝つ!<br>このターンの間、自分のSP推しスキル「幸運兎」の[ホロパワー:-3]を[ホロパワー:-1]に変更する。", //KEYWORD
+		"白◇◇<br>ぺこちゃん、壊れちゃうよ~<br>160紫+50<br>サイコロを3回振る。出た目の合計数が15以上なら、手札が7枚になるまで、自分のデッキを引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-018", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-018_R.png", //SRC
+		"IRyS", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Promise #歌", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>響き渡る凱歌<br>自分の推しホロメンが〈IRyS〉なら、自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から2枚を手札に加える。そしてホロパワーをシャッフルする。", //KEYWORD
+		"◇<br>天使の加護、悪魔の気まぐれ<br>60紫+50<br>自分のアーカイブの[マスコットとファン]合計2枚を選び、自分の〈IRyS〉に割り振って付けられる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-019", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-019_R.png", //SRC
+		"轟はじめ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #ベイビー", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>走れ、青春の稲妻!<br>自分のターンの間、自分のセンターホロメンのバトンタッチに必要な無色-2。", //KEYWORD
+		"白白◇<br>あふれる青春パワー<br>130赤+50<br>このアーツで相手のホロメンをダウンさせた時、与えたダメージが300以上なら、自分のデッキの上から4枚をホロパワーにする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-020", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-020_C.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>幅広い声質<br>自分のステージに[緑青黄]エールがあるなら、自分のデッキから、Debut〈アユンダ・リス〉1枚をステージに出す。そしてデッキをシャッフルする。", //KEYWORD
+		"◇<br>リスの歌、聴いてね!<br>20<br>このホロメンに緑エールが付いているなら、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-021", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-021_U.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>かわいいもの大好き!<br>自分が後攻で最初のターンなら、自分のエールデッキの上から2枚を見る。その中から、エール1枚を自分のホロメンに送る。そして残ったエールをアーカイブする。", //KEYWORD
+		"◇<br>森に持って帰る!<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-022", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-022_C.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"160", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>ホロIDのやんちゃ娘<br>自分のステージのホロメン1人を選ぶ。自分のステージに[緑青黄]エールがあるなら、選んだホロメンのHP30回復。", //KEYWORD
+		"緑◇<br>ちょっといたずらが好きなだけ<br>40+<br>このホロメンに青エールが付いているなら、このアーツ+20。このホロメンに黄エールが付いているなら、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-023", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-023_U.png", //SRC
+		"アユンダ・リス", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"250", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"緑◇◇<br>United AREA<br>15<br>60+ 自分のエールデッキの上から1枚を自分の#ID1期生を持つBuzzホロメンに送る。このホロメンに[緑青黄]エールが合計10枚以上付いているなら、このアーツ+200。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-024", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-024_R.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"150", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>可憐な旅人<br>このホロメンのエール1枚をアーカイブできる:自分のデッキの上から4枚を見る。その中から、〈アユンダ・リス〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //KEYWORD
+		"緑◇<br>魔法の森まで一緒にどう?<br>50", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-025", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-025_U.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>見て見て、雪だるま!<br>自分のステージのエール1~3枚を選び、自分のホロメンに割り振って付け替えられる。", //KEYWORD
+		"緑◇◇<br>冬の奇跡<br>140黄+50<br>このホロメンに[緑青黄]エールが付いているなら、自分のデッキを2枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-026", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-026_RR.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>The Rise of the NUT Warrior<br>自分のエールデッキの枚数が0枚なら、このホロメンのアーツダメージは軽減されない。", //KEYWORD
+		"緑緑青青黄黄<br>エールの導き<br>240青+50<br>[センターポジション限定]このホロメンのエールすべてをアーカイブする。自分のデッキを2枚引き、自分のデッキの上から2枚をホロパワーにする。自分のアーカイブのエール2枚を#ID1期生を持つホロメン1人に送る。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-027", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-027_U.png", //SRC
+		"白銀ノエル", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #3期生 #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>団長と過ごす甘いひととき<br>自分のホロパワー1~2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、自分のデッキから、〈牛丼〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"緑◇<br>みんなにはナイショだよ<br>100+黄+50<br>このターンに自分が〈牛丼〉を使っていたなら、このアーツ+60。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-028", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-028_C.png", //SRC
+		"姫森ルーナ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #4期生 #ベイビー", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>これあげるのらね<br>自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブのカード名に「パソコン」を含むアイテム1枚を手札に戻せる。", //KEYWORD
+		"◇<br>等価交換なのら~<br>20<br>自分のアーカイブにカード名に「パソコン」を含むアイテムがあるなら、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-029", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-029_R.png", //SRC
+		"姫森ルーナ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #4期生 #ベイビー", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"160", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>姫を守る騎士たち<br>自分のステージの〈ルーナイト〉1枚をアーカイブできる:自分のデッキから、カード名に「パソコン」を含むアイテム1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"緑◇<br>うむ、くるしゅうないぞ!<br>40<br>自分のファンが付いているホロメンがいるなら、自分のエールデッキの上から1枚を自分のホロメンに送る。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-030", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-030_RR.png", //SRC
+		"姫森ルーナ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #4期生 #ベイビー", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>ルーナイトに捧ぐ演奏<br>自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブの〈ルーナイト〉1~2枚を選び、自分の〈姫森ルーナ〉に割り振って付けられる。", //KEYWORD
+		"緑◇<br>姫は強きパソコンを所望する<br>100+黄+50<br>自分の手札のカード名に「パソコン」を含むアイテム1~2枚をアーカイブできる:アーカイブしたアイテム1枚につき、このアーツ+50。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-031", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-031_R.png", //SRC
+		"セシリア・イマーグリーン", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Justice #語学", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"150", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>微睡みのトラウム<br>自分の推しホロメンが〈セシリア・イマーグリーン〉なら、このホロメンをお休みさせ、自分のデッキの上から2枚を見る。その中から、1枚を手札に加える。そして残ったカードをデッキの下に戻す。", //KEYWORD
+		"緑◇◇<br>古き時代より目覚めし者<br>90", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-032", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-032_R.png", //SRC
+		"輪堂千速", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"240", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>FLOW GLOWとしての本懐<br>このターンにステージに出た#FLOW GLOWを持つDebutホロメン1人を選ぶ。前の相手のターンに、自分の#FLOW GLOWを持つホロメンがダウンしていたなら、選んだホロメンを手札のホロメンを使ってBloomできる。", //KEYWORD
+		"緑緑<br>みんな、飛ばしていくよ!<br>60<br>自分のエールデッキの上から1枚をこのターンにBloomした#FLOW GLOWを持つホロメンに送る。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-033", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-033_C.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>恐竜愛<br>[コラボポジション限定]相手のターンで、このホロメンがダウンした時、自分のセンターホロメンに#恐竜を持つツールが付いているなら、自分の減るライフ-1。", //KEYWORD
+		"◇<br>サバイバルの始まり<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-034", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-034_U.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>にもパン<br>自分が後攻で最初のターンなら、自分のデッキから、[2nd〈アキ・ローゼンタール〉とツール]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"◇<br>癒し系ハーフエルフ<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-035", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-035_C.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"180", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>もっと心のくすぐったい部分から仲良くなりたいな<br>自分のステージのホロメンが3人以下なら、自分のデッキから、#1期生を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。", //KEYWORD
+		"赤<br>めげない!しょげない!諦めない!<br>40<br>自分の手札1枚をアーカイブし、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-036", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-036_U.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"150", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>熟練のサバイバル術<br>[コラボポジション限定]自分のセンターホロメンに#恐竜を持つツールが付いているなら、相手のホロメンのアーツは、自分のセンターホロメンしか対象にできない。", //KEYWORD
+		"赤◇<br>頼もしき相棒<br>50", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-037", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-037_R.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"230", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>備えは万全<br>[バックポジション限定]自分のステージに〈アキ・ローゼンタール〉が3人以上いるなら、相手のパフォーマンスステップの間、自分のライフは相手の能力で減らない。", //KEYWORD
+		"赤赤<br>全ロス回避<br>50<br>自分のアーカイブの〈アキ・ローゼンタール〉1枚を手札に戻す。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-038", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-038_U.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>神加護<br>自分の#恐竜を持つツールが付いている〈アキ・ローゼンタール〉全員のHP30回復。", //KEYWORD
+		"赤◇<br>テイムがうまくいきますように<br>100+紫+50<br>自分の#恐竜を持つツールが付いているホロメンがいるなら、このアーツ+40。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-039", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-039_RR.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>テイムの名手<br>このホロメンは、Buzzホロメンからアーツダメージを受けない。", //KEYWORD
+		"赤赤◇<br>恐竜ちゃんたち、やっちゃって!<br>170緑+50<br>[センターポジション限定]このホロメンに〈ティラノサウルス〉が付いているなら、相手のセンターホロメンとコラボホロメンに特殊ダメージ50を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-040", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-040_R.png", //SRC
+		"さくらみこ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #0期生 #ベイビー", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"180", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"赤◇<br>これがみことみんなの絆にぇ!<br>40<br>自分のデッキから、[〈金時〉と〈マグチ〉と〈みこだにぇー〉と〈35P〉]合計2枚を公開し、手札に加える。そしてデッキをシャッフルする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-041", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-041_U.png", //SRC
+		"カエラ・コヴァルスキア", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID3期生", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>holoh3ro集合!<br>自分のデッキの上から3枚を見る。その中から、#ID3期生を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //KEYWORD
+		"◇<br>Kaela is COOL<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-042", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-042_R.png", //SRC
+		"モココ・アビスガード", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Advent #ケモミミ", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>モココたちはいつも一緒!<br>自分のアーカイブの自分の推しホロメンと同じカード名の#Adventを持つホロメン1~2枚を手札に戻す。", //KEYWORD
+		"◇◇<br>シンクロドロー<br>120緑+50<br>自分のセンターが自分の推しホロメンと同じカード名なら、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-043", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-043_C.png", //SRC
+		"百灯キョーコ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"110", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>考えてるヒマなんてない!<br>自分のステージにエールが2枚以上あるなら、自分のデッキを1枚引く。", //KEYWORD
+		"赤<br>ポリス出勤!<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-044", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-044_R.png", //SRC
+		"百灯キョーコ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"180", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>休憩もそろそろ終わりかな<br>[センターポジション限定][ターンに1回]このホロメンがアーツダメージを受けた時、自分のエールデッキの上から1枚を自分の#アソビ★まわり隊!を持つバックホロメンに送れる。", //KEYWORD
+		"赤◇<br>情熱チャージ完了<br>50", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-045", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-045_RR.png", //SRC
+		"百灯キョーコ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>お困りごとは解決あるのみ<br>自分の推しホロメンが〈百灯キョーコ〉なら、自分のアーカイブのエール1~2枚をこのホロメンに送れる。", //KEYWORD
+		"赤赤◇◇<br>ほとばしる情熱<br>150紫+50<br>自分の手札が自分のステージのエールの枚数と同じになるまで、自分のデッキを引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-046", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-046_C.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"青<br>仲良くやろうじゃありませんか<br>20<br>自分のホロパワー1枚をアーカイブできる:自分のデッキから、#ReGLOSSを持つDebutホロメン2枚をステージに出す。そしてデッキをシャッフルする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-047", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-047_U.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>さて、お立ち会い<br>自分のホロパワーを見る。その中から、#文化を持つサポート1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。自分が後攻で最初のターンなら、自分のデッキを1枚引く。", //KEYWORD
+		"◇<br>解説開始<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-048", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-048_C.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>小粋なおすそわけ<br>自分のホロパワー1枚をアーカイブできる:自分のエールデッキの上から1枚を自分の#ReGLOSSを持つホロメンに送る。", //KEYWORD
+		"青<br>風流な返礼<br>30<br>自分のアーカイブのエール1枚を自分の#ReGLOSSを持つホロメンに送れる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-049", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-049_U.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"160", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>伝統の申し子<br>自分のアーカイブに#文化を持つサポートが3枚以上あるなら、このホロメンのHP+30。", //KEYWORD
+		"青◇<br>革新の体現者<br>40<br>自分のアーカイブに#文化を持つサポートが3枚以上あるなら、相手のホロメン1人に特殊ダメージ30を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-050", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-050_R.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"130", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>湧き出る知識<br>自分のホロパワーが5枚以上あるなら、自分のデッキを2枚引き、手札1枚をホロパワーにする。自分のブルームエフェクト「湧き出る知識」はターンに1回しか使えない。", //KEYWORD
+		"青<br>まだまだ語り足りません<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-051", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-051_U.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>いい質問ですねぇ<br>自分のデッキから、#文化を持つサポート1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"青◇<br>これを言うためにホロライブに入った!<br>60+白+50<br>自分のホロパワー1~2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、このアーツ+50。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-052", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-052_RR.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"220", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>風情に誘われて<br>自分のターンで、このホロメンがホロパワーからアーカイブに置かれた時、このホロメンを自分の手札に加える。", //KEYWORD
+		"青青◇◇<br>マジ雅じゃんそれ~!<br>120赤+50<br>自分の推しホロメンが〈儒烏風亭らでん〉なら、自分のホロパワー3枚をアーカイブできる:自分のアーカイブに#文化を持つサポートが5枚以上あるなら、相手のDebut以外のホロメン2人に特殊ダメージ100を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-053", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-053_U.png", //SRC
+		"常闇トワ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #4期生 #歌 #シューター", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>一緒に歌おう!<br>自分のステージの#歌を持つ2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。", //KEYWORD
+		"◇<br>高め合う歌い手<br>20<br>このアーツがこのターンに使う3回目のアーツなら、自分のデッキから2nd〈常闇トワ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-054", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-054_R.png", //SRC
+		"シオリ・ノヴェラ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Advent", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>魅力的な収集物<br>自分の手札のサポート2枚をアーカイブできる:自分のデッキから、〈シオリ・ノヴェラ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"青青<br>コレクションの対価<br>40+<br>自分のアーカイブにサポートが4枚以上あるなら、このアーツ+40。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-055", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-055_R.png", //SRC
+		"フワワ・アビスガード", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Advent #ケモミミ", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>フワワたちはいつも仲良し!<br>自分のアーカイブのエール1~2枚を自分の推しホロメンと同じカード名の#Adventを持つホロメン1人に送れる。", //KEYWORD
+		"◇◇<br>シンクロアタック<br>100赤+50<br>自分のセンターが自分の推しホロメンと同じカード名なら、相手のホロメン1人に特殊ダメージ30を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-056", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-056_C.png", //SRC
+		"水宮枢", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"160", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>8の段言ってみて<br>相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のホロメン1人に特殊ダメージ20を与える。自分のブルームエフェクト「8の段言ってみて」はターンに1回しか使えない。", //KEYWORD
+		"青<br>8×5=45<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-057", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-057_R.png", //SRC
+		"水宮枢", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"240", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>重き愛を背負え!<br>[センターポジション限定]相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のセンターホロメンのアーツに必要な無色+1。", //KEYWORD
+		"青青<br>SNSに載せるからみんな集合!<br>40<br>自分のデッキの上から3枚を見る。その中から、#FLOW GLOWを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-058", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-058_RR.png", //SRC
+		"水宮枢", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>もちうまい<br>相手のHPが100以上減っているバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。", //KEYWORD
+		"青<br>ぴゃーーーーーーーー<br>50赤+50<br>自分のアーカイブの〈けはい〉1枚をこのホロメンに付ける。その後、相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-059", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-059_C.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"紫<br>元ヤン(グガール)<br>20", //ART1
+		"紫◇◇<br>誰がおばさんじゃ!<br>60", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-060", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-060_U.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>しごできっぽいでしょ?<br>自分が後攻で最初のターンなら、自分のデッキから、[1st〈一条莉々華〉と〈限界飯〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"◇<br>社長業、絶好調!<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-061", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-061_C.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"180", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"紫<br>弱音はここに置いていく<br>30<br>自分のデッキを1枚引き、手札1枚をアーカイブする。", //ART1
+		"紫◇<br>リスクをバネに<br>50+<br>自分の初期ライフから減っているライフ1につき、このアーツ+10。", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-062", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-062_U.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"150", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>リラックスプレジデント<br>自分のデッキから、〈莉々華が作ったご飯食べられるよね?〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //KEYWORD
+		"紫◇<br>てこやふ<br>50+<br>自分のアーカイブの〈限界飯〉1枚につき、このアーツ+10。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-063", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-063_R.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>社長からの招集<br>自分のデッキの上から3枚を見る。その中から、#ReGLOSSを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //KEYWORD
+		"紫<br>いいこと思いついた!!<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-064", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-064_U.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>料理系VTuber?<br>このホロメンがダウンした時、自分のアーカイブの〈限界飯〉1枚を手札に戻せる。", //KEYWORD
+		"紫◇◇<br>限界の先へ<br>100+緑+50<br>自分のアーカイブの〈限界飯〉1枚につき、このアーツ+20。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-065", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-065_RR.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>酔っぱらいわかめ<br>[センターポジション限定]自分のライフが初期ライフから4以上減っているなら、相手のセンターホロメンのエール1枚をエールデッキの下に戻す。戻したなら、自分のエールデッキの上から1枚をこのホロメンに送る。", //KEYWORD
+		"紫紫◇<br>ろんとうにすみせまんでした。<br>120+黄+50<br>自分のライフが初期ライフから4以上減っているなら、このアーツ+60。6以上減っているなら、かわりに、このアーツ+100。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-066", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-066_R.png", //SRC
+		"鷹嶺ルイ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #秘密結社holoX #トリ #お酒", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>交渉成立<br>自分の推しホロメンが〈鷹嶺ルイ〉で、前の相手のターンに自分のホロメンがダウンしていたなら、自分のメインステップに、自分のDebutホロメンを、手札のこのホロメンを使ってBloomレベルを無視してBloomできる。", //KEYWORD
+		"紫<br>ﾊｯﾊｰ↑<br>70+黄+50<br>[センターポジション限定]このターンにこのホロメンがBloomしていたなら、このアーツ+70。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-067", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-067_R.png", //SRC
+		"一伊那尓栖", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Myth #絵 #海", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>「変な本」の加護<br>相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、このホロメンのアーツは、相手のバックの2ndホロメンも対象にできる。", //KEYWORD
+		"紫紫◇◇<br>縦横無尽な触手<br>150緑+50<br>相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、相手のホロメン1人に特殊ダメージ50を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-068", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-068_U.png", //SRC
+		"綺々羅々ヴィヴィ", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"240", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>お金取るで?<br>自分のアーカイブの#FLOW GLOWを持つホロメン1枚を手札に戻せる。戻したなら、相手は、自身のデッキを1枚引く。自分のブルームエフェクト「お金取るで?」はターンに1回しか使えない。", //KEYWORD
+		"紫紫<br>やーらし!<br>70+<br>相手の手札が7枚以上あるなら、このアーツ+50。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-069", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-069_C.png", //SRC
+		"熱千めら", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>「アソビ」心<br>[ターンに1回]このホロメンがアーツダメージを受けた時、自分のデッキを1枚引く。", //KEYWORD
+		"紫<br>お面の少女<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-070", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-070_R.png", //SRC
+		"熱千めら", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"160", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>火消しの心意気<br>自分のデッキから、ギフトを持つホロメン1~3枚をアーカイブする。そしてデッキをシャッフルする。", //KEYWORD
+		"紫<br>見回りタイム<br>30<br>自分のアーカイブにギフトを持つホロメンが4枚以上あるなら、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-071", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-071_RR.png", //SRC
+		"熱千めら", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"紫", //COLOR
+		"210", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>タダでは転ばない<br>このホロメンがダウンした時、自分のアーカイブの〈熱千めら〉1枚を手札に戻せる。", //KEYWORD
+		"紫◇◇<br>わしは負けんのじゃー!<br>150緑+50<br>自分のアーカイブのギフトを持つホロメン20枚をデッキに戻してシャッフルできる:相手のライフ-1。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-072", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-072_C.png", //SRC
+		"鈴鳴つづり", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"黄<br>郵便屋兼運び屋<br>20+<br>自分のステージのエールの枚数が相手より少ないなら、このアーツ+20。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-073", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-073_U.png", //SRC
+		"鈴鳴つづり", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>荷物のお届け<br>自分が後攻で最初のターンなら、自分のデッキから、〈鈴鳴つづり〉2枚を公開し、手札に加える。そしてデッキをシャッフルする。さらに、相手のエールデッキの上から1枚を相手のホロメンに送る。", //KEYWORD
+		"◇<br>一緒に笑顔もお届け<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-074", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-074_C.png", //SRC
+		"鈴鳴つづり", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>渡す手紙はどこだっけ?<br>自分のデッキを1枚引く。自分のステージのエールの枚数が相手より少ないなら、かわりに、自分のデッキを2枚引き、手札1枚をデッキの下に戻す。", //KEYWORD
+		"黄<br>読まずにたべちゃった!<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-075", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-075_U.png", //SRC
+		"鈴鳴つづり", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"130", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>どんどん届けちゃいますよ?<br>相手のエールデッキの上から1枚を相手のホロメンに送れる:この能力でエールを送られたホロメンに特殊ダメージ30を与える。自分のブルームエフェクト「どんどん届けちゃいますよ?」はターンに1回しか使えない。", //KEYWORD
+		"黄◇<br>お届け先(ターゲット)はあなた<br>40+<br>相手のステージにエールが5枚以上あるなら、このアーツ+30。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-076", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-076_R.png", //SRC
+		"鈴鳴つづり", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"250", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>ヤギの郵便屋さん<br>相手のパフォーマンスステップが終了する時、自分のステージのエールの枚数が相手より少ないなら、自分のアーカイブのエール1枚をこのホロメンに送る。", //KEYWORD
+		"黄◇<br>お届け物は丁寧にっ…!?<br>50<br>自分のデッキの上から4枚を見る。その中から、〈鈴鳴つづり〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-077", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-077_U.png", //SRC
+		"鈴鳴つづり", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>最高のアソビを求めて<br>相手のアーカイブのエール1~3枚を相手のホロメン1人に送る。", //KEYWORD
+		"黄<br>よしよししてあげます<br>60+白+50<br>自分のステージのエールの枚数が相手より少ないなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-078", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-078_RR.png", //SRC
+		"鈴鳴つづり", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#アソビ★まわり隊！", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"200", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>暗躍する運び屋<br>[センターポジション限定]相手のターンで、自分のステージのエールの枚数が相手より少ないなら、このホロメンが受けるアーツダメージ-20。", //KEYWORD
+		"黄黄<br>「よしよし」担当<br>110+青+50<br>相手のステージにエールが5枚以上あるなら、このアーツ+50。相手のステージのエールが7枚以上あるなら、かわりに、このアーツ+80。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-079", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-079_U.png", //SRC
+		"雪花ラミィ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ハーフエルフ #お酒", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"170", //HP
+		"1st", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>酒は百薬の長<br>[コラボポジション限定][ターンに1回]自分のターンで、自分の#ラミィのお酒を持つサポートがアーカイブに置かれた時、自分のデッキを1枚引く。", //KEYWORD
+		"黄<br>酔えば酔うほど強くなる<br>10+<br>自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、このアーツ+50。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-080", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-080_R.png", //SRC
+		"ジジ・ムリン", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#EN #Justice", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>パズルゴッド<br>[ターンに1回]自分の〈ジジ・ムリン〉に重なっているホロメン1枚をアーカイブできる:自分の〈ジジ・ムリン〉1人をアクティブにする。", //KEYWORD
+		"黄<br>グレムリンイリュージョン<br>50青+50<br>このホロメンに重なっているホロメンが0枚なら、相手のコラボホロメンかバックホロメン1人に特殊ダメージ30を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-081", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-081_R.png", //SRC
+		"音乃瀬奏", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #歌", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>ﾎﾎｯ<br>[コラボポジション限定]このホロメンが相手のホロメンをダウンさせた時、自分の推しホロメンが〈音乃瀬奏〉なら、このホロメンをバックポジションに移動させる。", //KEYWORD
+		"黄黄黄<br>おまえら、見たか!<br>100+青+50<br>自分のステージのエールの枚数が相手より多いなら、このアーツ+50。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-082", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-082_C.png", //SRC
+		"虎金妃笑虎", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"コラボエフェクト<br>虎と繋がりたい<br>自分の推しホロメンが〈虎金妃笑虎〉なら、自分のエールデッキの上から1枚をアーカイブできる:自分のデッキを1枚引く。", //KEYWORD
+		"◇<br>虎のいる生活<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-083", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-083_R.png", //SRC
+		"虎金妃笑虎", //NAME
+		"Buzzホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"R", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"250", //HP
+		"1st", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ブルームエフェクト<br>仲間たちに笑顔を<br>自分のステージのエール1~2枚を選び、このホロメン以外の#FLOW GLOWを持つホロメンに割り振って付け替えられる。", //KEYWORD
+		"黄黄<br>笑いに捧げた人生<br>50<br>このホロメンのエール2枚をアーカイブできる:自分のデッキを2枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンがダウンした時、自分のライフ-2", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-084", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-084_RR.png", //SRC
+		"虎金妃笑虎", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"RR", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"190", //HP
+		"2nd", //LEVEL
+		"◇◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"ギフト<br>自分を虎だと思ってる成人女性<br>自分のパフォーマンスステップの間、自分のセンターの〈虎金妃笑虎〉の黄エールすべては、2枚として扱う。", //KEYWORD
+		"黄黄黄<br>研ぎ澄まされるセンス<br>140青+50", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-085", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-085_C.png", //SRC
+		"バトルパソコン", //NAME
+		"サポート", //TYPE
+		"アイテム", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"サイコロを1回振る。1なら、自分のデッキから、1stホロメン1枚を公開し、手札に加える。1以外なら、自分のデッキから、エクストラを持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-086", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-086_B_U.png", //SRC
+		"アユンダモード", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。<br><br>以下の能力から1つを選んで使う。<br><br>■相手のアーカイブのエール以外のカードを1枚選ぶ。選んだカードを相手のデッキの下に戻す。<br><br>■相手は、自身のステージのツール1枚をアーカイブする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"自分の〈アユンダモード〉はターンに1回しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-087", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-087_C.png", //SRC
+		"言えぬ", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"自分のアーカイブのファン1~2枚を選び、自分のホロメンに割り振って付ける。その後、自分のステージにファンが3枚以上あるなら、相手のセンターホロメンに特殊ダメージ50を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-088", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-088_U.png", //SRC
+		"お届け先(ターゲット)は――あなた、ですねっ?", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分のステージのホロメン全員が#アソビ★まわり隊を持つホロメンでなければ使えない。<br><br>自分のデッキを2枚引く。自分のステージのエールの枚数が相手より少ないなら、相手のホロメン1人に特殊ダメージ20を与える。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-089", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-089_C.png", //SRC
+		"皆勤賞", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。その後、自分のステージに同じカード名の[Debutと1stと2nd]ホロメンがいるなら、自分のデッキを2枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-090", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-090_C.png", //SRC
+		"狐族密会", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"自分のデッキを2枚引く。その後、自分のデッキの上から5枚を見る。その中から、[マスコットとファン]1枚ずつを公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-091", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-091_C.png", //SRC
+		"月曜日ちゃん", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈音乃瀬奏〉でなければ使えない。<br><br>このターンの間、自分のステージの〈音乃瀬奏〉全員のアーツ+20。その後、自分のアーカイブのエール1~3枚を選び、自分の〈音乃瀬奏〉に割り振って送る。この能力でエールを送られたホロメン1人につき、自分のデッキを1枚引く。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-092", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-092_U.png", //SRC
+		"獅白杯", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈獅白ぼたん〉でなければ使えない。<br><br>このターンの間、自分のステージの〈獅白ぼたん〉全員のアーツ+20し、自分のステージの〈獅白ぼたん〉がアーツダメージで相手のセンターホロメンをダウンさせた時、相手は、自身のバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-093", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-093_U.png", //SRC
+		"儒烏風亭らでんの博物館巡り", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"#文化", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈儒烏風亭らでん〉でなければ使えない。<br><br>自分のデッキを2枚引き、手札1枚をホロパワーにする。その後、自分のアーカイブに#文化を持つサポートが3枚以上あるなら、自分のエールデッキの上から1枚を自分の#ReGLOSSを持つホロメンに送る。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-094", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-094_C.png", //SRC
+		"儒烏風亭らでんの美術館巡り", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"#文化", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈儒烏風亭らでん〉でなければ使えない。<br><br>自分のデッキの上から1枚をホロパワーにする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"自分の〈儒烏風亭らでんの美術館巡り〉はターンに1回しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-095", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-095_C.png", //SRC
+		"チキン温め会場", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、前の相手のターンに自分のホロメンがダウンしていなければ使えない。<br><br>自分のセンターホロメンを選ぶ。次の相手のパフォーマンスステップが開始する時、自分のコラボホロメンがいるなら、選んだホロメンをお休みさせてバックポジションに移動させる。そのホロメンは、次の自分のリセットステップでアクティブにならない。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-096", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-096_C.png", //SRC
+		"貯金箱籠城ASMR", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。<br><br>自分のデッキを4枚引く。次の自分のパフォーマンスステップが開始する時、自分の手札2枚をアーカイブする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-097", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-097_U.png", //SRC
+		"莉々華が作ったご飯食べられるよね?", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"自分のステージの〈一条莉々華〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。その後、自分のアーカイブに〈限界飯〉が3枚以上あるなら、自分のアーカイブのエール1枚を自分の〈一条莉々華〉に送る。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"自分の〈莉々華が作ったご飯食べられるよね?〉はターンに1回しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-098", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-098_C.png", //SRC
+		"Ririka's Kitchen", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このカードは、自分の推しホロメンが〈一条莉々華〉で、自分のライフが初期ライフから7以上減っていなければ使えない。<br><br>相手は、自身のホロパワーの上から2枚をアーカイブする。その後、自分のデッキの上から2枚をホロパワーにする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"ターンに1枚しか使えない。", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-099", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-099_C.png", //SRC
+		"獅白ぼたんのアケコン", //NAME
+		"サポート", //TYPE
+		"ツール", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このツールが付いている〈獅白ぼたん〉のアーツ+20。<br><br>相手のターンで、このツールが付いているホロメンがダウンした時、自分の手札1枚をアーカイブできる:このツールを手札に戻す。<br><br>ツールは、自分のホロメン1人につき1枚だけ付けられる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-100", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-100_C.png", //SRC
+		"ティラノサウルス", //NAME
+		"サポート", //TYPE
+		"ツール", //TYPE2
+		"#恐竜", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◆2nd〈アキ・ローゼンタール〉に付いていたら能力追加<br><br>■このホロメンのHP+300。<br><br>■このホロメンのアーツは、自分のコラボホロメンがいなければ使えない。<br><br>■このホロメンがダウンした時、さらに自分のライフ-2。<br><br>ツールは、自分のホロメン1人につき1枚だけ付けられる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-101", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-101_U.png", //SRC
+		"プテラノドン", //NAME
+		"サポート", //TYPE
+		"ツール", //TYPE2
+		"#恐竜", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◆〈アキ・ローゼンタール〉に付いていたら能力追加<br><br>■このホロメンがコラボした時、自分のデッキの上から4枚を見る。その中から、〈アキ・ローゼンタール〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。<br><br>■このホロメンがダウンした時、このホロメンに付いている〈プテラノドン〉1枚をデッキの下に戻す。<br><br>ツールは、自分のホロメン1人につき1枚だけ付けられる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP10-102", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-102_C.png", //SRC
+		"鈴鳴つづりのライフル", //NAME
+		"サポート", //TYPE
+		"ツール", //TYPE2
+		"", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このツールが付いている〈鈴鳴つづり〉のアーツ+10。<br><br>◆1st以上の〈鈴鳴つづり〉に付いていたら能力追加<br><br>■このホロメンがアーツを使った時、相手のエールが3枚以上付いているホロメン1人に特殊ダメージ20を与える。<br><br>ツールは、自分のホロメン1人につき1枚だけ付けられる。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP01-032", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP01-032_C_03.png", //SRC
+		"アキ・ローゼンタール", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #1期生 #ハーフエルフ #お酒", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"100", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>アロ~ナ!<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP01-038", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP01-038_C_03.png", //SRC
+		"兎田ぺこら", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #3期生 #ケモミミ", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"90", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"緑<br>こんぺこー!<br>20+<br>サイコロを1回振れる:偶数の時、このアーツ+20。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP03-009", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP03-009_C_03.png", //SRC
+		"姫森ルーナ", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #4期生 #ベイビー", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"白", //COLOR
+		"90", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>みんな~、おりゅ~?<br>10<br>自分の〈ルーナイト〉が付いているホロメンがいない時、自分のデッキから、〈ルーナイト〉1枚を公開し、自分のホロメンに付ける。そしてデッキをシャッフルする。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP03-016", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP03-016_C_02.png", //SRC
+		"獅白ぼたん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#JP #5期生 #ケモミミ #シューター", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"100", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>ららーいおん♪<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP03-073", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP03-073_C_02.png", //SRC
+		"アユンダ・リス", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#ID #ID1期生 #ケモミミ #歌", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"110", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>こんリス<br>20", //ART1
+		"◇◇◇<br>ぷるぷる~<br>60<br>このホロメンのエール1枚を、自分の〈戌神ころね〉に付け替えられる。", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP04-020", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP04-020_C_02.png", //SRC
+		"儒烏風亭らでん", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #お酒", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"緑", //COLOR
+		"110", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>儒烏風亭一門は前座見習い!<br>20", //ART1
+		"緑◇<br>儒烏風亭らでんでございます!<br>40", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hBP04-032", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP04-032_C_02.png", //SRC
+		"一条莉々華", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #ReGLOSS #料理 #語学", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"赤", //COLOR
+		"100", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>こんりり<br>30", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hSD11-002", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-002_C_03.png", //SRC
+		"虎金妃笑虎", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"黄", //COLOR
+		"130", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>ニコたんが~来たァー!<br>20", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
+		],
+	[
+		"hSD11-007", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hSD11-007_C_03.png", //SRC
+		"水宮枢", //NAME
+		"ホロメン", //TYPE
+		"", //TYPE2
+		"#DEV_IS #FLOW GLOW", //TAG
+		"C", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"青", //COLOR
+		"120", //HP
+		"Debut", //LEVEL
+		"◇", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"◇<br>しゅぴしゅわー<br>20<br>相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色エール+1。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"このホロメンはデッキに何枚でも入れられる", //EXTRA
+		"" //BAN
 		]
 	]
