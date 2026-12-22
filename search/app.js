@@ -59,6 +59,9 @@ function typesSel(){ return state.sel.type; }
 function typeAllows(list){ var s = typesSel(); return !s.length || s.some(function(t){ return list.indexOf(t) != -1; }); }
 var PROD_ORDER = []; (function(){ var seen = {}; for(var i = cardData.length - 1; i >= 0; i--){ var p = cardData[i][PRODUCT]; if(p && !seen[p]){ seen[p] = 1; PROD_ORDER.push(p); } } })();
 
+var PROD_CODE = {}; (function(){ var cnt = {}; cardData.forEach(function(c){ var p = c[PRODUCT]; if(!p) return; var k = c[ID].split('-')[0]; (cnt[p] = cnt[p] || {})[k] = (cnt[p][k] || 0) + 1; }); for(var p in cnt){ var best = '', n = 0; for(var k in cnt[p]) if(cnt[p][k] > n){ n = cnt[p][k]; best = k; } PROD_CODE[p] = p == 'PRカード' ? 'PR' : best; } })();
+function prodLabel(v){ return PROD_CODE[v] ? '<span class="pcode">' + esc(PROD_CODE[v]) + '</span> ' + esc(v) : esc(v); }
+
 var FACETS = [
 	{key:'type', label:'カード種類', values: TYPES},
 	{key:'color', label:'色', values: COLORS_ALL, labelHtml: labelHtmlC, modal:'cm'},
@@ -69,7 +72,7 @@ var FACETS = [
 	{key:'name', label:'ホロメン', values: allValues('name'), scroll:true, show:function(){ return typeAllows(['推しホロメン','ホロメン','Buzzホロメン']); }, ctx:'ホロメン・推し'},
 	{key:'tag', label:'タグ', values: allValues('tag'), scroll:true, modal:'tm'},
 	{key:'flag', label:'制限・特殊', values:[FLAG_BAN, FLAG_ANY, FLAG_ONCE]},
-	{key:'product', label:'収録商品', values: ordered(PROD_ORDER, allValues('product')), scroll:true}
+	{key:'product', label:'収録商品', values: ordered(PROD_ORDER, allValues('product')), scroll:true, labelOf: prodLabel}
 ];
 var MODE_HINT = {any:'任一：具有任一個所選項目即可。', all:'全部：所選項目都要有，可以多出其他項目。', exact:'完全一致：剛好就是所選項目，不能多也不能少。'};
 function facet(key){ return FACETS.filter(function(f){ return f.key == key; })[0]; }
