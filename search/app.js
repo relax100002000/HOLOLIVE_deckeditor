@@ -480,7 +480,6 @@ function infoTable(c){
 	else if(T == '推しホロメン') r('LIFE', esc(c[HP]));
 	if(HOLO_TYPES.indexOf(T) != -1) r('バトンタッチ', str_to_img(esc(c[BATON])));
 	if(c[BAN] !== '') rows.push('<tr class="ban"><th>制限カード</th><td>' + parseInt(c[BAN], 10) + '</td></tr>');
-	r('収録商品', esc(prods.join(' ／ ')));
 	if(T == '推しホロメン'){
 		rows.push(skillBlock(I('stageskill.png'), c[STAGESKILL], 0));
 		rows.push(skillBlock(I('skill.png'), c[SKILL], 1));
