@@ -466,11 +466,16 @@ function artBlock(raw){
 	var L = raw.split('<br>');
 	return '<tr><td colspan="2">' + str_to_img(L[0] || '') + ' <b>' + esc(L[1] || '') + '</b>' + (L[2] ? ' ' + power_to_img(esc(L[2])) : '') + (L.length > 3 ? '<br>' + L.slice(3).map(effect_to_img).join('<br>') : '') + '</td></tr>';
 }
+function qaLink(c, html){   // 卡名連到官網卡片頁（有該卡的 Q&A）
+	var id = (typeof OFFICIAL_ID !== 'undefined') ? OFFICIAL_ID[c[ID]] : null;
+	var url = id ? 'https://hololive-official-cardgame.com/cardlist/?id=' + id : 'https://hololive-official-cardgame.com/cardlist/cardsearch/?keyword=' + encodeURIComponent(c[ID]);
+	return '<a href="' + url + '" target="_blank" rel="noopener" title="官網卡片頁（含 Q&amp;A）">' + html + '</a>';
+}
 function infoTable(c){
 	var rows = [], T = c[TYPE], prods = PRODS[c[ID]] || [];
 	function r(label, val){ if(val !== '' && val != null) rows.push('<tr><th>' + label + '</th><td>' + val + '</td></tr>'); }
 	r('カードナンバー', esc(c[ID]));
-	r('カード名', esc(c[NAME]));
+	r('カード名', qaLink(c, esc(c[NAME])));
 	r('カードタイプ', esc(T) + (c[TYPE2] && SUPS.indexOf(c[TYPE2]) != -1 ? '／' + esc(c[TYPE2]) : ''));
 	if(T != 'サポート' && T != 'エール') r('色', color_to_img(esc(c[COLOR])));
 	else if(T == 'エール') r('色', color_to_img(esc(c[COLOR])));
