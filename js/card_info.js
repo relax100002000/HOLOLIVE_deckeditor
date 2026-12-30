@@ -43815,5 +43815,30 @@ var cardData = [
 		"", //ART5
 		"このホロメンはデッキに何枚でも入れられる", //EXTRA
 		"" //BAN
+		],
+	[
+		"hBP04-091", //ID
+		"https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-091_U.png", //SRC
+		"限界飯", //NAME
+		"サポート", //TYPE
+		"イベント", //TYPE2
+		"#食べ物", //TAG
+		"U", //RARE
+		"ブースターパック グローリー・エコー", //PRODUCT
+		"", //COLOR
+		"", //HP
+		"", //LEVEL
+		"", //BATON
+		"", //STAGESKILL
+		"", //SKILL
+		"", //SPSKILL
+		"", //KEYWORD
+		"このターンの間、自分の〈一条莉々華〉1人のアーツに必要な◇-1。自分の〈限界飯〉はターンに1回しか使えない。", //ART1
+		"", //ART2
+		"", //ART3
+		"", //ART4
+		"", //ART5
+		"", //EXTRA
+		"" //BAN
 		]
 	]
